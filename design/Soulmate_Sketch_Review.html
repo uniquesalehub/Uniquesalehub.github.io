@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soulmate Sketch: An Honest Review</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="42983b8d23eb4574===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-navy': '#24344D',
+        'cream-white': '#FAF7F2',
+        'rose-gold': '#C48B7F',
+        'rose-gold-soft': '#F7EAE7',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'light-primary': '#0D1F37',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24344D',
+        'light-on-primary-container': '#EBF1FA',
+        'light-secondary': '#825248',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F7EAE7',
+        'light-on-secondary-container': '#4C251D',
+        'light-tertiary': '#725B32',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF7F2',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FAF7F2',
+        'light-surface-dim': '#EAE5DD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F1EA',
+        'light-surface-container': '#EFEAE1',
+        'light-surface-container-high': '#E6E0D6',
+        'light-surface-container-highest': '#DDD6CA',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E6E0D6',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#D5CEC3',
+        'dark-primary': '#B7C7E7',
+        'dark-on-primary': '#21314A',
+        'dark-primary-container': '#24344D',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F6B8AA',
+        'dark-on-secondary': '#4C251D',
+        'dark-secondary-container': '#673B32',
+        'dark-on-secondary-container': '#FFDAD3',
+        'dark-tertiary': '#E1C291',
+        'dark-on-tertiary': '#402D08',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13161C',
+        'dark-on-background': '#EAE6DF',
+        'dark-surface': '#13161C',
+        'dark-surface-dim': '#13161C',
+        'dark-surface-bright': '#2E333F',
+        'dark-surface-container-lowest': '#0D1015',
+        'dark-surface-container-low': '#1A1E26',
+        'dark-surface-container': '#212630',
+        'dark-surface-container-high': '#2A303C',
+        'dark-surface-container-highest': '#343B49',
+        'dark-on-surface': '#EAE6DF',
+        'dark-surface-variant': '#44474D',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'accordion-toggle': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'accordion-toggle': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'accordion-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .accordion-chevron { transform: rotate(180deg); }
+  </style>
+</head>
+<body class="bg-cream-white text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1) Visible Top Affiliate & Entertainment Banner -->
+    <div role="region" aria-label="Affiliate disclosure banner" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="w-full bg-soft-navy text-light-on-primary-container border-b border-rose-gold/40 px-page-margin py-gutter-sm">
+      <div class="max-w-3xl mx-auto flex items-start sm:items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md text-rose-gold shrink-0 mt-0.5 sm:mt-0" aria-hidden="true">info</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container text-pretty">
+          This page contains affiliate links. I may earn a commission at no extra cost to you. For entertainment purposes only.
+        </p>
+      </div>
+    </div>
+
+    <main class="flex-1 flex flex-col gap-section pb-section">
+
+      <!-- 2) Hero Section -->
+      <header class="w-full bg-light-surface-container-low border-b border-light-outline-variant px-page-margin py-gutter-xl md:py-section">
+        <div class="max-w-3xl mx-auto flex flex-col items-start gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm text-light-secondary">
+            <span class="font-label text-label-md tracking-wide">Soulmate Sketch Review</span>
+            <span aria-hidden="true" class="text-rose-gold">•</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Independent Editorial Guide</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile md:text-display-lg text-soft-navy text-balance">
+            Soulmate Sketch: An Honest Review
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            A clear, unhurried look at how the personalized portrait service works, what arrives in your inbox, and whether it is worth trying in 2026.
+          </p>
+
+          <div class="pt-gutter-xs w-full sm:w-auto">
+            <a href="#quiz-cta" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-soft-navy text-light-on-primary font-label border border-rose-gold/50 shadow-sm hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-soft-navy transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Try the Soulmate Sketch Quiz</span>
+              <span class="material-symbols-outlined text-title-md text-rose-gold" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- 3) "What is it?" Section with 3 Short Cards -->
+      <section aria-labelledby="what-is-it-heading" class="w-full px-page-margin">
+        <div class="max-w-3xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="what-is-it-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-navy text-balance">
+              What is it?
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Soulmate Sketch is an online digital keepsake service that pairs a short questionnaire with a custom-drawn portrait and written reading.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-rose-gold-soft text-light-secondary shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit_note</span>
+                </span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Short Quiz</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  You answer five brief questions about your birth details, values, and relationship preferences.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-rose-gold-soft text-light-secondary shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">draw</span>
+                </span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Custom Sketch</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  An artist creates a digital charcoal-style portrait alongside a written personality summary.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-rose-gold-soft text-light-secondary shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mark_email_read</span>
+                </span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Private Delivery</h3>
+              </header>
+              <div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Your portrait and notes are delivered straight to your email within 24 hours—no app required.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4) Pros and Cons Two-Column Box -->
+      <section aria-labelledby="pros-cons-heading" class="w-full px-page-margin">
+        <div class="max-w-3xl mx-auto flex flex-col gap-gutter-lg">
+          <h2 id="pros-cons-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-navy text-balance">
+            Pros &amp; Cons
+          </h2>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md grid grid-cols-2 divide-x divide-light-outline-variant overflow-hidden">
+            <!-- Pros Column -->
+            <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Pros</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-success shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Fast 24-hour email delivery</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-success shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">No ongoing subscription fees</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-success shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Thoughtful written profile</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-success shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">60-day refund policy</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Cons Column -->
+            <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md bg-light-surface-container-low/50">
+              <div class="flex items-center gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">remove_circle_outline</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Cons</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">close</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Digital file only, no print</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">close</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Optional add-ons at checkout</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">close</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Not a dating or match service</span>
+                </li>
+                <li class="flex items-start gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">close</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">Entertainment value only</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5) "Who is it for?" Section -->
+      <section aria-labelledby="who-is-it-for-heading" class="w-full px-page-margin">
+        <div class="max-w-3xl mx-auto bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 id="who-is-it-for-heading" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-navy text-balance">
+            Who is it for?
+          </h2>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+            This experience resonates most with adults 35 and older who enjoy thoughtful self-reflection, astrology-inspired keepsakes, or a lighthearted conversation starter—without the pressure of swiping on dating apps.
+          </p>
+
+          <ul class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">favorite_border</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="text-soft-navy">Curious singles starting a new chapter:</strong> A gentle, private way to reflect on the qualities you value in a partner.
+              </span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="text-soft-navy">Fans of intuition and symbolism:</strong> Ideal if you appreciate tarot, birth-chart readings, or personalized art.
+              </span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 mt-0.5" aria-hidden="true">info</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                <strong class="text-soft-navy">Who should skip it:</strong> Anyone looking for scientific matchmaking, verified introductions, or guaranteed real-world outcomes.
+              </span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6) FAQ with 5 Questions -->
+      <section aria-labelledby="faq-heading" class="w-full px-page-margin">
+        <div class="max-w-3xl mx-auto flex flex-col gap-gutter-lg">
+          <h2 id="faq-heading" data-design-text-token="headline-md" class="font-headline text-headline-md md:text-headline-lg text-soft-navy text-balance">
+            Frequently Asked Questions
+          </h2>
+
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+            <details open class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-navy">How long does it take to receive the sketch?</span>
+                <span class="material-symbols-outlined accordion-chevron text-light-secondary transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-light-outline-variant/50">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Most orders are delivered to your email inbox within 24 hours. During peak weekends, delivery can occasionally take up to 48 hours.
+                </p>
+              </div>
+            </details>
+
+            <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-navy">Is Soulmate Sketch a dating site or matchmaking service?</span>
+                <span class="material-symbols-outlined accordion-chevron text-light-secondary transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-light-outline-variant/50">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  No. It does not create a public profile, connect you with other members, or send messages. It is a one-time digital portrait and written reading meant purely for entertainment.
+                </p>
+              </div>
+            </details>
+
+            <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-navy">What information do I need to provide in the quiz?</span>
+                <span class="material-symbols-outlined accordion-chevron text-light-secondary transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-light-outline-variant/50">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  The quiz asks for your first name, birth date, gender preference, and a few simple personality prompts. You do not need to upload any photos or share sensitive personal details.
+                </p>
+              </div>
+            </details>
+
+            <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-navy">Is my personal information kept private?</span>
+                <span class="material-symbols-outlined accordion-chevron text-light-secondary transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-light-outline-variant/50">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Yes. Your quiz answers and resulting sketch are sent privately to the email address you provide and are never published or shared on a public directory.
+                </p>
+              </div>
+            </details>
+
+            <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-navy">What if I am not satisfied with my reading?</span>
+                <span class="material-symbols-outlined accordion-chevron text-light-secondary transition-transform duration-accordion-toggle ease-accordion-toggle shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-light-outline-variant/50">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Orders are backed by a 60-day money-back guarantee through the checkout provider, so you can request a full refund if the portrait or reading does not meet your expectations.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7) Final Call-to-Action Section -->
+      <section id="quiz-cta" aria-label="Final call to action" class="w-full px-page-margin">
+        <div class="max-w-3xl mx-auto bg-soft-navy text-light-on-primary-container rounded-lg p-gutter-lg sm:p-gutter-xl flex flex-col items-center text-center gap-gutter-md border border-rose-gold/40">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary text-balance">
+            Curious to See What Your Quiz Reveals?
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-prose text-pretty">
+            Take the five-question assessment on the official site and decide for yourself—with a 60-day refund window if it is not for you.
+          </p>
+          <a href="#top" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-xl py-gutter-md rounded bg-rose-gold-soft text-light-on-secondary-container font-label border border-rose-gold hover:bg-cream-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md sm:text-label-lg">Try the Soulmate Sketch Quiz</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer with Privacy Policy and Disclaimer Links -->
+    <footer class="w-full bg-light-surface-container-low border-t border-light-outline-variant px-page-margin py-gutter-xl">
+      <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-center sm:text-left">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-soft-navy">Soulmate Sketch Review</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">
+            Independent editorial review. For entertainment purposes only.
+          </p>
+        </div>
+
+        <nav aria-label="Footer legal links" class="flex items-center gap-gutter-lg">
+          <a href="#privacy-policy" data-design-text-token="label-md" class="font-label text-label-md text-soft-navy hover:text-light-secondary underline underline-offset-4 transition-colors duration-state-change">
+            Privacy Policy
+          </a>
+          <a href="#disclaimer" data-design-text-token="label-md" class="font-label text-label-md text-soft-navy hover:text-light-secondary underline underline-offset-4 transition-colors duration-state-change">
+            Disclaimer
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

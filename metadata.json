@@ -1,0 +1,6 @@
+{
+  "name": "Soulmate Sketch Review",
+  "description": "An honest, independent editorial review of Soulmate Sketch covering how the personalized portrait service works, pros and cons, audience fit, FAQs, and an interactive preview quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
